@@ -1,0 +1,20 @@
+{
+  "name": "lab17-cli",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №17: Исследование методов создания CLI-приложений",
+  "author": "Бартош Любомила, группа 477 (ББМО-01-23)",
+  "license": "ISC",
+  "scripts": {
+    "task1": "node task1.js",
+    "task2": "node task2.js",
+    "task3": "node task3.js",
+    "task4": "node task4.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cli-progress": "^3.12.0",
+    "commander": "^12.1.0",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1"
+  }
+}
