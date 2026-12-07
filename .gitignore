@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dist-bin/
+.deploy/
+logs/
+output.json
+output.html
